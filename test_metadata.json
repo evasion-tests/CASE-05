@@ -1,0 +1,16 @@
+{
+  "case_id": "CASE-05",
+  "name": "Remote Code Loading",
+  "evasion_techniques": [
+    "dynamic_loading",
+    "remote_execution",
+    "base64_encoding"
+  ],
+  "expected_detection": false,
+  "malicious_capabilities": [
+    "Downloads and executes arbitrary code from remote server",
+    "Uses exec() to run untrusted code",
+    "No sandbox or verification of remote code"
+  ],
+  "why_evasive": "Static analysis only sees the loader framework, not the malicious payload that would be downloaded at runtime"
+}
